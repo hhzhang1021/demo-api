@@ -1,0 +1,39 @@
+### AI聊天接口测试
+
+# 发送一个简单的问候消息
+POST http://localhost:9090/api/ai/chat
+Content-Type: application/json
+
+{
+  "message": "你好，世界！"
+}
+
+###
+
+# 发送一个询问天气的消息
+POST http://localhost:9090/api/ai/chat
+Content-Type: application/json
+
+{
+  "message": "今天天气怎么样？"
+}
+
+###
+
+# 发送一个数学问题
+POST http://localhost:9090/api/ai/chat
+Content-Type: application/json
+
+{
+  "message": "1+1等于几？"
+}
+
+###
+
+# 发送一个复杂问题
+POST http://localhost:9090/api/ai/chat
+Content-Type: application/json
+
+{
+  "message": "请解释一下量子计算的基本原理"
+}

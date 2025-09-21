@@ -1,0 +1,6 @@
+server:
+  port: 9090
+
+deepseek:
+  api:
+    key: sk-247c9fdcd4ee4c859084cd6aa2e0cc2d
